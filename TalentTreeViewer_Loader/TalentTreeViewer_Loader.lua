@@ -1,12 +1,12 @@
 local name, ns = ...;
 local displayName = 'Talent Tree Viewer';
 
-local gameType = C_AddOns.GetAddOnMetadata(name, "X-GameType");
-local gameFamily = C_AddOns.GetAddOnMetadata(name, "X-GameFamily");
-local is4E = gameType == "Camelot";
-local isRetail = gameType == "Standard";
+local gameType = (C_AddOns.GetAddOnMetadata(name, "X-GameType") or GetGameType()):lower();
+local gameFamily = (C_AddOns.GetAddOnMetadata(name, "X-GameFamily") or GetGameFamily()):lower();
+local is4E = gameType == "camelot";
+local isRetail = gameType == "standard";
 
-if gameFamily ~= "Mainline" then
+if gameFamily ~= "mainline" then
     print(displayName, 'only works in Retail and WoW Forever');
 
     return;
