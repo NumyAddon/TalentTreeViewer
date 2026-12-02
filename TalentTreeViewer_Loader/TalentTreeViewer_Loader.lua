@@ -14,7 +14,7 @@ end
 
 --- @class TalentViewerLoader
 local TVLoader = {};
-TalentViewerLoader = TVLoader;
+_G.TalentViewerLoader = TVLoader;
 
 local LibDBIcon = LibStub('LibDBIcon-1.0');
 local L = ns.L;
